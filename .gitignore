@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+bin/
+include/
+lib/
+share/
+pyvenv.cfg
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data folder (keep the folder structure but ignore all files except .gitkeep)
+data/*
+!data/.gitkeep
+
+# Local database/visualization outputs
+graph_visualization.html
+
+# IDE/Editor settings
+.vscode/
+.idea/
