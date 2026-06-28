@@ -1,4 +1,4 @@
-# GraphRAG MCP Server & Batch Ingestion System (Phase 2)
+# GraphRAG MCP Server & Batch Ingestion System
 
 This repository serves as a production-ready blueprint for a custom-hosted **Model Context Protocol (MCP)** server and **Batch Ingestion Pipeline** built in Python using the official `mcp` SDK (utilizing `FastMCP`) and connected to a **Neo4j AuraDB (Free/Paid Tier)** graph database.
 
